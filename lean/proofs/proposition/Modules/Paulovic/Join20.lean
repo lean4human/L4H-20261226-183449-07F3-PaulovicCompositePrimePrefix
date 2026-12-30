@@ -1,0 +1,27 @@
+import Paulovic.QuickTerms9
+import Paulovic.QuickStep10
+import Paulovic.QuickStep11
+import Paulovic.QuickStep12
+import Paulovic.QuickStep13
+import Paulovic.QuickStep14
+import Paulovic.QuickStep15
+import Paulovic.QuickStep16
+import Paulovic.QuickStep17
+import Paulovic.QuickStep18
+import Paulovic.QuickStep19
+import Paulovic.QuickStep20
+namespace Prefix
+theorem joined20 : paulovicPrefix a 20 := by
+  apply step20
+  apply step19
+  apply step18
+  apply step17
+  apply step16
+  apply step15
+  apply step14
+  apply step13
+  apply step12
+  apply step11
+  apply step10
+  exact terms9
+end Prefix

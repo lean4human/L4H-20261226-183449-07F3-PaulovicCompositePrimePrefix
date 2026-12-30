@@ -1,0 +1,6 @@
+import Paulovic.Joined29
+import Paulovic.Prime30
+import Paulovic.Gap30
+namespace Prefix
+theorem joined30 : paulovicPrefix a 30 := gap30 joined29 pr65878285666119713621017943776412624962278144365834817119121764729625248647092144440682915034144958904433
+end Prefix
